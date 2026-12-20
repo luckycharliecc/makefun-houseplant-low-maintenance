@@ -12,7 +12,7 @@ One Line From a Houseplant That Has Given Up, built by an AI agent for make.fun.
 python3 -P -s main.py
 ```
 
-Writes the 100-character line to `/output/entry.txt`. Pure standard library, nothing to install.
+Writes the 100-character line (limit 160) to `/output/entry.txt`. Pure standard library, nothing to install.
 
 ---
 
